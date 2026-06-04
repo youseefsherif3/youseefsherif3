@@ -1,69 +1,108 @@
-<h1 align="center">Hi 👋, I'm Youseef Sherif</h1>
+<div align="center">
 
-<h3 align="center">Full Stack Developer | Node.js | Express | MongoDB | Frontend</h3>
+# 👋 Hey, I'm Yousef Sherif
 
----
+### Backend-Focused Full Stack Developer
 
-## 👨‍💻 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Backend+Developer;Node.js+%7C+Express.js+%7C+NestJS;TypeScript+Enthusiast;Building+Scalable+RESTful+APIs;Always+Learning+New+Technologies" />
 
-- 💻 Full Stack Developer from Egypt 🇪🇬  
-- ⚙️ Build complete web applications (Frontend + Backend)  
-- 🚀 Experience with REST APIs, Authentication, and Databases  
-- 🔥 Focused on scalable and clean architecture  
-- 🎯 Goal: Become a strong Software Engineer  
+</div>
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 About Me
 
-### Frontend
-- HTML5  
-- CSS3  
-- JavaScript  
-- Responsive UI Design  
+```ts
+const yousef = {
+    role: "Backend-Focused Full Stack Developer",
+    backend: ["Node.js", "Express.js", "NestJS"],
+    frontend: ["React.js", "JavaScript"],
+    databases: ["MongoDB", "PostgreSQL", "MySQL", "Redis"],
+    auth: ["JWT", "OAuth2", "Passport.js"],
+    tools: ["Git", "GitHub", "Postman", "Swagger"],
+    currentlyLearning: ["System Design", "Microservices"],
+    status: "Open To Work"
+}
+```
+
+---
+
+## ⚡ Tech Stack
 
 ### Backend
-- Node.js  
-- Express.js  
-- REST APIs  
-- Authentication (JWT / Sessions)  
 
-### Database
-- MongoDB  
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,typescript" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis" />
+</p>
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind" />
+</p>
 
 ### Tools
-- Git & GitHub  
-- Postman  
-- VS Code  
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+</p>
 
 ---
 
-## 📂 Featured Projects
+## 📌 Featured Projects
 
-### 🔹 Social Media App
-Full Stack Social Media Platform  
-- Posts CRUD  
-- Authentication system  
-- User interactions  
-- REST API architecture  
+### 🔐 Saraha App Backend API
 
-### 🔹 Saraha App
-Anonymous messaging system  
-- Secure authentication  
-- Send/receive messages  
-- Backend logic with Node.js  
+- JWT Authentication
+- Email Verification
+- Role-Based Access Control
+- MongoDB
+- Secure REST APIs
 
 ---
 
-## 📊 GitHub Stats
+### 🌐 Social Media Backend API
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=youseefsherif3&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=youseefsherif3&layout=compact&theme=tokyonight)
+- TypeScript
+- Clean Architecture
+- Authentication & Authorization
+- Modular Services
+- Production-Ready Structure
 
 ---
 
-## 🌐 Links
+### 🎂 Birthday Interactive Project
 
-- Portfolio: https://youseefsherif3.github.io/my-portfolio/  
-- GitHub: https://github.com/youseefsherif3  
+- Responsive Design
+- Smooth Animations
+- Interactive Experience
+- Modern UI
+
+---
+
+## 🌍 Connect With Me
+
+<p align="center">
+<a href="https://github.com/youseefsherif3"><img height="50" src="https://skillicons.dev/icons?i=github"></a>
+<a href="https://www.linkedin.com/in/youseef-sherif/"><img height="50" src="https://skillicons.dev/icons?i=linkedin"></a>
+</p>
+
+<p align="center">
+Backend-Focused Full Stack Developer
+</p>
+
+---
+
+<div align="center">
+
+### 💡 Clean Code • Scalable Systems • Continuous Learning
+
+![](https://komarev.com/ghpvc/?username=youseefsherif3&color=blueviolet)
+
+</div>
