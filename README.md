@@ -72,6 +72,4 @@ Backend-Focused Full Stack Developer
 
 ### 💡 Clean Code • Scalable Systems • Continuous Learning
 
-![](https://komarev.com/ghpvc/?username=youseefsherif3&color=blueviolet)
-
 </div>
