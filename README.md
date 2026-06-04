@@ -55,37 +55,6 @@ const yousef = {
 
 ---
 
-## 📌 Featured Projects
-
-### 🔐 Saraha App Backend API
-
-- JWT Authentication
-- Email Verification
-- Role-Based Access Control
-- MongoDB
-- Secure REST APIs
-
----
-
-### 🌐 Social Media Backend API
-
-- TypeScript
-- Clean Architecture
-- Authentication & Authorization
-- Modular Services
-- Production-Ready Structure
-
----
-
-### 🎂 Birthday Interactive Project
-
-- Responsive Design
-- Smooth Animations
-- Interactive Experience
-- Modern UI
-
----
-
 ## 🌍 Connect With Me
 
 <p align="center">
